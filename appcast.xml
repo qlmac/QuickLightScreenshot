@@ -3,14 +3,14 @@
     <channel>
         <title>轻量截图</title>
         <item>
-            <title>1.0.6</title>
-            <pubDate>Wed, 02 Dec 2026 22:58:47 +0800</pubDate>
+            <title>1.0.7</title>
+            <pubDate>Mon, 07 Dec 2026 11:54:15 +0800</pubDate>
             <link>https://github.com/qlmac/QuickLightScreenshot</link>
-            <sparkle:version>7</sparkle:version>
-            <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://github.com/qlmac/QuickLightScreenshot/releases/download/v1.0.6-7/QuickLightScreenshot-1.0.6-7-Universal.md</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/qlmac/QuickLightScreenshot/releases/download/v1.0.6-7/QuickLightScreenshot-1.0.6-7-Universal.zip" length="13882642" type="application/octet-stream" sparkle:edSignature="K0Tpy4xFai9IZeohCa3VdkHNylf8b1+jh5PUEvyM34+Vv36Wuaq2fYoug+75z48QbkG0PG3egDf4U3S6hs+CBQ=="/>
+            <sparkle:releaseNotesLink>https://github.com/qlmac/QuickLightScreenshot/releases/download/v1.0.7-8/QuickLightScreenshot-1.0.7-8-Universal.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/qlmac/QuickLightScreenshot/releases/download/v1.0.7-8/QuickLightScreenshot-1.0.7-8-Universal.zip" length="14941197" type="application/octet-stream" sparkle:edSignature="DNBOxQ8o9YYruylOyfo02m77AhMAIF5EAhTj61L8+lINiIGJmleaNP0I1m7DljrQDbZEz385RcdxIGmamvDUBA=="/>
         </item>
     </channel>
 </rss>
