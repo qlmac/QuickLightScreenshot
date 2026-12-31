@@ -1,16 +1,16 @@
 <?xml version="1.0" standalone="yes"?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
-        <title>轻量截图</title>
+        <title>轻量截图翻译</title>
         <item>
-            <title>1.0.8</title>
-            <pubDate>Tue, 08 Dec 2026 10:43:19 +0800</pubDate>
+            <title>1.0.9</title>
+            <pubDate>Thu, 31 Dec 2026 15:59:45 +0800</pubDate>
             <link>https://github.com/qlmac/QuickLightScreenshot</link>
-            <sparkle:version>9</sparkle:version>
-            <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://github.com/qlmac/QuickLightScreenshot/releases/download/v1.0.8-9/QuickLightScreenshot-1.0.8-9-Universal.md</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/qlmac/QuickLightScreenshot/releases/download/v1.0.8-9/QuickLightScreenshot-1.0.8-9-Universal.zip" length="15884055" type="application/octet-stream" sparkle:edSignature="ifswlsbRfrFNaT/vnLlhLnEU96IMqkEyHJJoDhxAN4ovSwRgjPJwE3wEIiKgQTdR+MnAvXlf/GXvwA7+hnJKAA=="/>
+            <sparkle:releaseNotesLink>https://github.com/qlmac/QuickLightScreenshot/releases/download/v1.0.9-14/QuickLightScreenshot-1.0.9-14-Universal.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/qlmac/QuickLightScreenshot/releases/download/v1.0.9-14/QuickLightScreenshot-1.0.9-14-Universal.zip" length="18505757" type="application/octet-stream" sparkle:edSignature="GY47Kc0HgyeYV6yjhXHpXNFVvOI5VZDJNnNGtF1voFDt+q8Mh/Hn8DzJdEJXD/rNaSCaJ5grrrNrjnaZuHkbBg=="/>
         </item>
     </channel>
 </rss>
